@@ -1,5 +1,3 @@
-# Frequently asked questions
-
 ### PBP is crashing on startup, what do i do?
 
 - Download the [PBP-Fix.zip](https://cdn.discordapp.com/attachments/1048969274301096067/1049008024804671668/PBP-Fix.zip)
