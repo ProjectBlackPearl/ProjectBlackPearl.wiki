@@ -31,17 +31,17 @@ The response format for a Scraper is written in JSON an looks like this
 
 ## Options
 
-|Option|Value|Code|Optional|
-|:----|:----|:----|:----|
-|Title|Has to be a String|`public string Title => "PluginName"`|No|
-|Type|Currently only supports "Binary"|`public string Type => "Binary"`|No|
-|isPrefetch|Set to `true` if it uses a Prefetch scraper, otherwise set to false|`public bool isPrefetch => true or false` |Yes|
-|FirstPayloadScraper|Path to the prefetch scraper, Only set the value if `isPrefetch` is `true`|`public string FirstPayloadScraper => "Path/To/Prefetch"`|Yes|
-|FirstPayloadType|Type of the prefetch scraper, Only supports Binary and set if `isPrefetch` is `true`|`public string FirstPayloadType => "Binary"`|Yes|
-|ScraperPath|Path to the scraper|`public string ScraperPath => "Path/To/Scraper"`|No|
-|URL1Image - URL4Image|Path to the URL image (Example: URL is Mediafire so it would link to a Mediafire Img)|`public string URL<1-4>Image => "Path/To/Img"`|Only URL1Image is required|
-|URL1Type - URL4Type|Title to be displayed on the DL page|`public string URL<1-4>Type => "Title"`|Only URL1Type is required|
-|URL1Validator - URL4Validator|Validades the URL sent through the scraper with this one|`public string URL<1-4>Validator => "URL"`|Only URL1Validator is required|
+|Option                       |Value                                                                                |Optional                      |
+|-----------------------------|-------------------------------------------------------------------------------------|------------------------------|
+|Title                        |Has to be a String                                                                   |No                            |
+|Type                         |Currently only supports "Binary"                                                     |No                            |
+|isPrefetch                   |Set to `true` if it uses a Prefetch scraper, otherwise set to false                  |Yes                           |
+|FirstPayloadScraper          |Path to the prefetch scraper, Only set the value if `isPrefetch` is `true`           |Yes                           |
+|FirstPayloadType             |Type of the prefetch scraper, Only supports Binary and set if `isPrefetch` is `true` |Yes                           |
+|ScraperPath                  |Path to the scraper                                                                  |No                            |
+|URL1Image - URL4Image        |Path to the URL image (Example: URL is Mediafire so it would link to a Mediafire Img)|Only URL1Image is required    |
+|URL1Type - URL4Type          |Title to be displayed on the DL page                                                 |Only URL1Type is required     |
+|URL1Validator - URL4Validator|Validades the URL sent through the scraper with this one                             |Only URL1Validator is required|
 
 So an example of a valid plugin code would be like this
 
