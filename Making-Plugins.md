@@ -52,11 +52,28 @@ namespace KoolPlugin
     {
          public string Title => "KoolPlugin";
          public string Type => "Binary";
+
          public bool isPrefetch => false;
+         public string FirstPayloadScraper => "";
+         public string FirstPayloadType => "";
+
          public string ScraperPath => "C:\Scrapers\KoolScraper.exe";
+
          public string URL1Image => "C:\Image\Example.jpg";
          public string URL1Type => "Example";
-         public string URL1Validator => ""
+         public string URL1Validator => "";
+
+         public string URL2Image => "C:\Image\Example.jpg";
+         public string URL2Type => "Example";
+         public string URL2Validator => "";
+
+         public string URL3Image => "C:\Image\Example.jpg";
+         public string URL3Type => "Example";
+         public string URL3Validator => "";
+
+         public string URL4Image => "C:\Image\Example.jpg";
+         public string URL4Type => "Example";
+         public string URL4Validator => "";
     }
 }
 ```
